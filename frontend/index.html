@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PyBI Studio</title>
+  <!-- Fonts are local files in frontend/fonts/ (declared in css/style.css), so the app works offline. -->
+  <link rel="stylesheet" href="css/style.css">
+  <script src="plotly.min.js" defer></script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M6 20V11M12 20V5M18 20v-6"/></svg>
+      </div>
+      <span class="brand-name">PyBI Studio</span>
+    </div>
+
+    <!-- The 7 nav links are filled in by app.js from one list (single source) -->
+    <nav class="nav" id="nav" aria-label="Main"></nav>
+
+    <div class="sidebar-spacer"></div>
+
+    <div class="dataset-box" id="dataset-box">
+      <div class="small muted">Current dataset</div>
+      <div class="name" id="ds-name">No dataset loaded</div>
+      <div class="small muted" id="ds-size">Load a file to begin</div>
+    </div>
+
+    <div class="sidebar-footer">
+      <div class="account" id="account">
+        <div class="avatar" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>
+        </div>
+        <div>
+          <div class="who">Guest</div>
+          <div class="small muted">Reports stay on this device</div>
+        </div>
+      </div>
+      <!-- Log in / Sign up buttons are added in the optional last session -->
+      <div class="segmented" role="group" aria-label="Theme">
+        <button type="button" id="theme-dark" aria-pressed="true">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg> Dark
+        </button>
+        <button type="button" id="theme-light" aria-pressed="false">
+          <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg> Light
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main" id="main"></main>
+</div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+Structure.txt
+gemini.md
+summary.md
+test.txt
+plan.md

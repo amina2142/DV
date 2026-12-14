@@ -1,0 +1,4 @@
+# Optional: AI-assisted text-to-chart. The app works without these.
+# Pin the exact versions you tested (from `pip freeze`).
+google-genai==3.7.0
+python-dotenv==1.2.4
